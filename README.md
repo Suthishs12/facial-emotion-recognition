@@ -1,12 +1,12 @@
-# 🎭 Facial Emotion Recognition using OpenCV & Deep Learning
+Facial Emotion Recognition using OpenCV & Deep Learning
 
-## 📌 Project Overview
+ Project Overview
 This project is a real-time facial emotion recognition system that uses a webcam to detect human faces and predict emotions such as **happy, sad, surprise, neutral.. 
 It displays emotion percentages and the dominant emotion on a live camera feed using deep learning techniques.
 
 ---
 
-## 🚀 Features
+ Features
 - Real-time webcam emotion detection
 - Emotion percentage visualization
 - Dominant emotion prediction
@@ -15,8 +15,7 @@ It displays emotion percentages and the dominant emotion on a live camera feed u
 - Clean and professional UI
 
 ---
-
-## 🛠️ Technologies Used
+ Technologies Used
 - **Python**
 - **OpenCV**
 - **FER (Facial Emotion Recognition)**
