@@ -1,0 +1,5 @@
+opencv-python
+fer
+mtcnn
+tensorflow
+numpy
